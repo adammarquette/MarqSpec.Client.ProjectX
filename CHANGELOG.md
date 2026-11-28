@@ -12,6 +12,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Build and CI (no effect on the package)
+
+- Releases publish to nuget.org with **Trusted Publishing**: a one-hour key from the job's GitHub OIDC token
+  replaces the stored `NUGET_API_KEY`, whose expiry blocked the first v3.0.1 push
+  ([ADR-0013](documentation/adr/0013-nuget-trusted-publishing.md), gh#133)
+
 ## [3.0.1] - 2026-11-28
 
 A patch release. Nothing on the public API changed; the one behaviour change removes retries from a
