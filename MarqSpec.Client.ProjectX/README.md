@@ -1,5 +1,10 @@
 # ProjectX API Client
 
+[![CI](https://github.com/adammarquette/MarqSpec.Client.ProjectX/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/adammarquette/MarqSpec.Client.ProjectX/actions/workflows/ci.yml)
+[![NuGet](https://img.shields.io/nuget/v/MarqSpec.Client.ProjectX.svg)](https://www.nuget.org/packages/MarqSpec.Client.ProjectX)
+[![NuGet downloads](https://img.shields.io/nuget/dt/MarqSpec.Client.ProjectX.svg)](https://www.nuget.org/packages/MarqSpec.Client.ProjectX)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/adammarquette/MarqSpec.Client.ProjectX/blob/main/LICENSE)
+
 A .NET client library for the ProjectX REST API, providing easy access to market data and trading operations.
 
 ## Features
@@ -773,6 +778,10 @@ Both are marked `[Obsolete]` and produce a compiler warning; neither has been re
 
 - .NET 8.0 or .NET 10.0 — the package multi-targets both, and both are first-class
 - Valid ProjectX API credentials
+
+## Changelog
+
+Release history, including breaking changes and migration notes: [CHANGELOG.md](https://github.com/adammarquette/MarqSpec.Client.ProjectX/blob/main/CHANGELOG.md).
 
 ## License
 

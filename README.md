@@ -1,5 +1,10 @@
 # MarqSpec.Client.ProjectX
 
+[![CI](https://github.com/adammarquette/MarqSpec.Client.ProjectX/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/adammarquette/MarqSpec.Client.ProjectX/actions/workflows/ci.yml)
+[![NuGet](https://img.shields.io/nuget/v/MarqSpec.Client.ProjectX.svg)](https://www.nuget.org/packages/MarqSpec.Client.ProjectX)
+[![NuGet downloads](https://img.shields.io/nuget/dt/MarqSpec.Client.ProjectX.svg)](https://www.nuget.org/packages/MarqSpec.Client.ProjectX)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 A .NET client library for the ProjectX gateway — REST over Refit, real-time over SignalR. It is a **transport
 client**: it moves requests and events, and it makes no trading decisions
 ([R-8](documentation/projectx-client-prd.md)).
@@ -115,6 +120,10 @@ Read [`CONTRIBUTING.md`](CONTRIBUTING.md). In short: issue first, branch off `de
 `<type>/<issue-id>_<title>`, push the branch before you start, Conventional Commits, PR back into `develop`.
 Promotion is one-way — `staging` ← `develop`, `main` ← `staging` — and **the git tag is the version**
 ([ADR-0006](documentation/adr/0006-tag-driven-versioning.md)).
+
+## Changelog
+
+Release history, including breaking changes and migration notes, is in [`CHANGELOG.md`](CHANGELOG.md).
 
 ## License
 
