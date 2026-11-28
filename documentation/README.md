@@ -37,6 +37,7 @@ nothing is rewritten in place. Records grow by dated `## Update` entries under a
 | [0004](adr/0004-hub-client-is-a-singleton.md) | 0.5K | Changing a DI lifetime — the consumer depends on the singleton |
 | [0005](adr/0005-multi-targeting.md) | 0.4K | Adding a dependency, or wondering why `net8.0` is still here |
 | [0006](adr/0006-tag-driven-versioning.md) | 0.6K | Cutting a release, or looking for `<Version>` and not finding it |
+| [0013](adr/0013-nuget-trusted-publishing.md) | 0.7K | A release fails to push, or you are looking for the nuget.org API key and not finding it |
 | [0007](adr/0007-local-test-environment.md) | 0.8K | Working on the fake gateway, compose, or the integration tier |
 | [0008](adr/0008-branch-ladder-and-governance.md) | 0.7K | Anything about branches, merge methods, rulesets or labels |
 | [0011](adr/0011-trade-direction-is-nullable.md) | 0.7K | Changing `TradeLogType` or market-hub `ContractId` stamping |
