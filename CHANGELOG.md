@@ -12,6 +12,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- The packaged README (the one nuget.org renders) shows CI, NuGet version, download and license badges, and
+  links this changelog. The repository README gets the same (gh#138)
+
 ## [3.0.1] - 2026-11-28
 
 A patch release. Nothing on the public API changed; the one behaviour change removes retries from a
