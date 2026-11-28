@@ -149,7 +149,9 @@ possible rather than merely discouraged.
 1. Promote `develop → staging`, verify, then `staging → main`.
 2. Tag `main` as **`vMAJOR.MINOR.PATCH`** — always the `v` prefix.
 3. Publish a GitHub release from that tag. The release workflow packs, signs the version from the tag, pushes
-   the `.nupkg` and its `.snupkg` to nuget.org, and waits on the `production` environment approval first.
+   the `.nupkg` and its `.snupkg` to nuget.org, and waits on the `production` environment approval first. It
+   authenticates with nuget.org **Trusted Publishing**: a one-hour key from the job's OIDC token, so there is no
+   stored API key to expire or rotate ([ADR-0013](documentation/adr/0013-nuget-trusted-publishing.md)).
 4. Update `CHANGELOG.md` in the promotion PR, not afterwards — a release with no changelog entry is the
    condition that produced the current 1.0.3–1.0.5 gap.
 
